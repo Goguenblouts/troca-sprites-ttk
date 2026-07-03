@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin - Troca de Sprites TTK</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+
+    <div id="loginScreen" class="login-box panel">
+      <h2>🔒 Painel Admin</h2>
+      <div class="field">
+        <label for="pass">Senha</label>
+        <input id="pass" type="password" placeholder="Senha do admin">
+      </div>
+      <div class="actions" style="margin-top:16px">
+        <button class="submit" id="loginBtn">Entrar</button>
+      </div>
+      <div class="msg err" id="loginMsg"></div>
+    </div>
+
+    <div id="adminScreen" style="display:none">
+      <header class="hero" style="padding:16px 0 20px">
+        <span class="badge">Admin · <span id="canalNome">TTK</span></span>
+        <h1 style="font-size:28px">Pedidos de Troca</h1>
+      </header>
+
+      <div class="panel">
+        <div class="admin-toolbar">
+          <input id="searchNick" type="text" placeholder="🔎 Pesquisar por nick...">
+          <select id="filterSprite">
+            <option value="">Todos os sprites</option>
+          </select>
+          <select id="filterStatus">
+            <option value="">Todos os status</option>
+            <option value="Pendente">Pendente</option>
+            <option value="Concluido">Concluído</option>
+          </select>
+          <button class="row-actions" id="refreshBtn" style="background:#1a2340;border:1px solid var(--panel-border);color:var(--text);padding:9px 16px;border-radius:10px;cursor:pointer;">↻ Atualizar</button>
+        </div>
+
+        <div id="tableWrap">
+          <table class="orders">
+            <thead>
+              <tr>
+                <th>Data</th>
+                <th>Nick</th>
+                <th>Epic ID</th>
+                <th>Sprites</th>
+                <th>Status</th>
+                <th>Ações</th>
+              </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+          </table>
+          <div class="empty" id="emptyState" style="display:none">Nenhum pedido encontrado.</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+[
+  { "id": "water", "name": "Water Sprite", "rarity": "rare", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Water_Unvault_Ch7S3_ui_L.webp" },
+  { "id": "earth", "name": "Earth Sprite", "rarity": "rare", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Earth_Ch7S3_UI_L.webp" },
+  { "id": "fire", "name": "Fire Sprite", "rarity": "rare", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Fire_Unvault_Ch7S3_ui_L.webp" },
+  { "id": "air", "name": "Air Sprite", "rarity": "rare", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Air_Default_L.webp" },
+  { "id": "fishy", "name": "Fishy Sprite", "rarity": "rare", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Fishy_ui_L.webp" },
+  { "id": "duck", "name": "Duck Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Duck_Default_L.webp" },
+  { "id": "ghost", "name": "Ghost Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Ghost_Unvault_L.webp" },
+  { "id": "demon", "name": "Demon Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_RedDemon_Default_L.webp" },
+  { "id": "king", "name": "King Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_King_ui_L.webp" },
+  { "id": "striker", "name": "Striker Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Soccer_ui_L.webp" },
+  { "id": "aura", "name": "Aura Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Drifter_ui_L.webp" },
+  { "id": "dream", "name": "Dream Sprite", "rarity": "legendary", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Sleepy_ui_L.webp" },
+  { "id": "punk", "name": "Punk Sprite", "rarity": "legendary", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Punk_ui_L.webp" },
+  { "id": "boss", "name": "Boss Sprite", "rarity": "legendary", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Boss_ui_L.webp" },
+  { "id": "seven", "name": "Seven Sprite", "rarity": "legendary", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Seven_ui_L.webp" },
+  { "id": "burnt-peanut", "name": "Burnt Peanut", "rarity": "mythic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_BurntPeanut_ui_L.webp" },
+  { "id": "zero-point", "name": "Zero Point Sprite", "rarity": "mythic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_ZeroPoint_ui_L.webp" },
+  { "id": "grim", "name": "Grim Sprite", "rarity": "mythic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_GrimReaper_Default_L.webp" }
+]

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Troca de Sprites - TTK</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <span class="badge">Live · <span id="canalNome">TTK</span></span>
+      <h1>Troca de Sprites</h1>
+      <p>Escolha os sprites que você quer trocar e preencha seu nick. Seu pedido cai direto na lista do canal.</p>
+    </header>
+
+    <form id="form">
+      <div class="panel">
+        <div class="field">
+          <label for="nick">👤 Nick do Fortnite</label>
+          <input id="nick" type="text" placeholder="Ex: Goguenblouts" maxlength="40" required>
+        </div>
+        <div class="field">
+          <label for="epicId">🆔 Epic ID (opcional)</label>
+          <input id="epicId" type="text" placeholder="Opcional" maxlength="40">
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="section-title">
+          <h2>📸 Escolha os sprites</h2>
+          <span class="counter" id="counter"><b>0</b> selecionado(s)</span>
+        </div>
+        <div class="grid" id="grid"></div>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="submit" id="submitBtn">Enviar Pedido</button>
+      </div>
+      <div class="msg" id="msg"></div>
+    </form>
+
+    <footer>
+      Painel do dono do canal: <a href="admin.html">/admin</a>
+    </footer>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
