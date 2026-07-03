@@ -11,6 +11,7 @@
   --epic: #b24dff;
   --legendary: #ff9f3f;
   --mythic: #ffd93f;
+  --special: #e8d9ff;
   --success: #4dff9f;
   --danger: #ff5470;
 }
@@ -184,6 +185,7 @@ header.hero p {
 .rarity-epic .rarity-tag { background: var(--epic); color: #1c0530; }
 .rarity-legendary .rarity-tag { background: var(--legendary); color: #341600; }
 .rarity-mythic .rarity-tag { background: var(--mythic); color: #332700; }
+.rarity-special .rarity-tag { background: linear-gradient(90deg, #d6b8ff, #8be9ff); color: #1c0530; }
 
 .card .check {
   position: absolute;

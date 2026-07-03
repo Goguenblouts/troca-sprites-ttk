@@ -1,20 +1,78 @@
 [
   { "id": "water", "name": "Water Sprite", "rarity": "rare", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Water_Unvault_Ch7S3_ui_L.webp" },
+  { "id": "water-gold", "name": "Gold Water Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Water_Gold_ui_L.webp" },
+  { "id": "water-gummy", "name": "Gummy Water Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Water_Candy_ui_L.webp" },
+  { "id": "water-galaxy", "name": "Galaxy Water Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Water_Galaxy_ui_L.webp" },
+
   { "id": "earth", "name": "Earth Sprite", "rarity": "rare", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Earth_Ch7S3_UI_L.webp" },
+  { "id": "earth-gold", "name": "Gold Earth Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Earth_Gold_ui_L.webp" },
+  { "id": "earth-gummy", "name": "Gummy Earth Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Earth_Candy_ui_L.webp" },
+  { "id": "earth-galaxy", "name": "Galaxy Earth Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Earth_Galaxy_ui_L.webp" },
+
   { "id": "fire", "name": "Fire Sprite", "rarity": "rare", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Fire_Unvault_Ch7S3_ui_L.webp" },
-  { "id": "air", "name": "Air Sprite", "rarity": "rare", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Air_Default_L.webp" },
-  { "id": "fishy", "name": "Fishy Sprite", "rarity": "rare", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Fishy_ui_L.webp" },
+  { "id": "fire-gold", "name": "Gold Fire Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Fire_Gold_ui_L.webp" },
+  { "id": "fire-gummy", "name": "Gummy Fire Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Fire_Candy_ui_L.webp" },
+  { "id": "fire-galaxy", "name": "Galaxy Fire Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Fire_Galaxy_ui_L.webp" },
+
   { "id": "duck", "name": "Duck Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Duck_Default_L.webp" },
+  { "id": "duck-gold", "name": "Gold Duck Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Duck_Gold_L.webp" },
+  { "id": "duck-gummy", "name": "Gummy Duck Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Duck_Candy_L.webp" },
+  { "id": "duck-galaxy", "name": "Galaxy Duck Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Duck_Galaxy_L.webp" },
+
   { "id": "ghost", "name": "Ghost Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Ghost_Unvault_L.webp" },
-  { "id": "demon", "name": "Demon Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_RedDemon_Default_L.webp" },
-  { "id": "king", "name": "King Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_King_ui_L.webp" },
-  { "id": "striker", "name": "Striker Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Soccer_ui_L.webp" },
-  { "id": "aura", "name": "Aura Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Drifter_ui_L.webp" },
+  { "id": "ghost-gold", "name": "Gold Ghost Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Ghost_Gold_L.webp" },
+  { "id": "ghost-gummy", "name": "Gummy Ghost Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Ghost_Candy_L.webp" },
+  { "id": "ghost-galaxy", "name": "Galaxy Ghost Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Ghost_Galaxy_L.webp" },
+
   { "id": "dream", "name": "Dream Sprite", "rarity": "legendary", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Sleepy_ui_L.webp" },
+  { "id": "dream-gold", "name": "Gold Dream Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Sleepy_Gold_ui_L.webp" },
+  { "id": "dream-gummy", "name": "Gummy Dream Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Sleepy_Candy_ui_L.webp" },
+  { "id": "dream-galaxy", "name": "Galaxy Dream Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Sleepy_Galaxy_ui_L.webp" },
+
+  { "id": "demon", "name": "Demon Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_RedDemon_Default_L.webp" },
+  { "id": "demon-gold", "name": "Gold Demon Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_RedDemon_Gold_L.webp" },
+  { "id": "demon-gummy", "name": "Gummy Demon Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_RedDemon_Candy_L.webp" },
+  { "id": "demon-galaxy", "name": "Galaxy Demon Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_RedDemon_Galaxy_L.webp" },
+
   { "id": "punk", "name": "Punk Sprite", "rarity": "legendary", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Punk_ui_L.webp" },
-  { "id": "boss", "name": "Boss Sprite", "rarity": "legendary", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Boss_ui_L.webp" },
-  { "id": "seven", "name": "Seven Sprite", "rarity": "legendary", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Seven_ui_L.webp" },
+  { "id": "punk-gold", "name": "Gold Punk Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Punk_Gold_ui_L.webp" },
+  { "id": "punk-gummy", "name": "Gummy Punk Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Punk_Candy_ui_L.webp" },
+  { "id": "punk-galaxy", "name": "Galaxy Punk Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Punk_Galaxy_ui_L.webp" },
+
+  { "id": "king", "name": "King Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_King_ui_L.webp" },
+  { "id": "king-gold", "name": "Gold King Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_King_Gold_ui_L.webp" },
+  { "id": "king-gummy", "name": "Gummy King Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_King_Candy_ui_L.webp" },
+  { "id": "king-galaxy", "name": "Galaxy King Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_King_Galaxy_ui_L.webp" },
+
   { "id": "burnt-peanut", "name": "Burnt Peanut", "rarity": "mythic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_BurntPeanut_ui_L.webp" },
+
   { "id": "zero-point", "name": "Zero Point Sprite", "rarity": "mythic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_ZeroPoint_ui_L.webp" },
-  { "id": "grim", "name": "Grim Sprite", "rarity": "mythic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_GrimReaper_Default_L.webp" }
+  { "id": "zero-point-gold", "name": "Gold Zero Point Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_ZeroPoint_Gold_ui_L.webp" },
+  { "id": "zero-point-gummy", "name": "Gummy Zero Point Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_ZeroPoint_Candy_ui_L.webp" },
+  { "id": "zero-point-galaxy", "name": "Galaxy Zero Point Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_ZeroPoint_Galaxy_ui_L.webp" },
+
+  { "id": "fishy", "name": "Fishy Sprite", "rarity": "rare", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Fishy_ui_L.webp" },
+  { "id": "fishy-gold", "name": "Gold Fishy Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Fishy_Gold_ui_L.webp" },
+  { "id": "fishy-gummy", "name": "Gummy Fishy Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Fishy_Candy_ui_L.webp" },
+  { "id": "fishy-galaxy", "name": "Galaxy Fishy Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Fishy_Galaxy_ui_L.webp" },
+
+  { "id": "striker", "name": "Striker Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Soccer_ui_L.webp" },
+  { "id": "striker-gold", "name": "Gold Striker Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Soccer_Gold_L.webp" },
+  { "id": "striker-gummy", "name": "Gummy Striker Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Soccer_Candy_L.webp" },
+  { "id": "striker-galaxy", "name": "Galaxy Striker Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Soccer_Galaxy_L.webp" },
+
+  { "id": "aura", "name": "Aura Sprite", "rarity": "epic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Drifter_ui_L.webp" },
+  { "id": "aura-gold", "name": "Gold Aura Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Drifter_Gold_ui_L.webp" },
+  { "id": "aura-gummy", "name": "Gummy Aura Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Drifter_Candy_ui_L.webp" },
+  { "id": "aura-galaxy", "name": "Galaxy Aura Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Drifter_Galaxy_ui_L.webp" },
+
+  { "id": "boss", "name": "Boss Sprite", "rarity": "legendary", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Boss_ui_L.webp" },
+  { "id": "boss-gold", "name": "Gold Boss Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Boss_Gold_ui_L.webp" },
+  { "id": "boss-gummy", "name": "Gummy Boss Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Boss_Candy_ui_L.webp" },
+  { "id": "boss-galaxy", "name": "Galaxy Boss Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Boss_Galaxy_ui_L.webp" },
+
+  { "id": "grim", "name": "Grim Sprite", "rarity": "mythic", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_GrimReaper_Default_L.webp" },
+  { "id": "grim-gold", "name": "Gold Grim Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_GrimReaper_Gold_L.webp" },
+  { "id": "grim-gummy", "name": "Gummy Grim Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_GrimReaper_Candy_L.webp" },
+  { "id": "grim-galaxy", "name": "Galaxy Grim Sprite", "rarity": "special", "image": "https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_GrimReaper_Galaxy_L.webp" }
 ]

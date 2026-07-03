@@ -16,7 +16,7 @@ const nickInput = document.getElementById("nick");
 const epicInput = document.getElementById("epicId");
 
 function rarityLabel(r) {
-  return { rare: "Raro", epic: "Épico", legendary: "Lendário", mythic: "Mítico" }[r] || r;
+  return { rare: "Raro", epic: "Épico", legendary: "Lendário", mythic: "Mítico", special: "Variante" }[r] || r;
 }
 
 async function loadSprites() {
@@ -25,9 +25,18 @@ async function loadSprites() {
   renderGrid();
 }
 
-function renderGrid() {
+function renderGrid(filterText) {
+  const query = (filterText || "").trim().toLowerCase();
+  const list = query
+    ? state.sprites.filter(s => s.name.toLowerCase().includes(query))
+    : state.sprites;
+
   grid.innerHTML = "";
-  state.sprites.forEach(sprite => {
+  if (list.length === 0) {
+    grid.innerHTML = '<div class="empty">Nenhum sprite encontrado.</div>';
+    return;
+  }
+  list.forEach(sprite => {
     const card = document.createElement("div");
     card.className = `card rarity-${sprite.rarity}`;
     card.dataset.id = sprite.id;
@@ -117,3 +126,7 @@ form.addEventListener("submit", async (e) => {
 
 document.getElementById("canalNome").textContent = CONFIG.CANAL_NOME;
 loadSprites();
+
+document.getElementById("spriteSearch").addEventListener("input", (e) => {
+  renderGrid(e.target.value);
+});
