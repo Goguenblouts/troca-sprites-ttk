@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Motion - Troca de Sprites</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+
+  html, body {
+    height: 100%;
+    background: #050611;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    font-family: 'Segoe UI', Arial, sans-serif;
+  }
+
+  .stage {
+    position: relative;
+    width: min(100vw, 56.25vh);
+    height: min(177.77vw, 100vh);
+    aspect-ratio: 9/16;
+    background:
+      radial-gradient(circle at 25% 15%, rgba(168,107,255,0.35), transparent 45%),
+      radial-gradient(circle at 80% 85%, rgba(77,215,255,0.28), transparent 50%),
+      linear-gradient(180deg, #070914, #0b0e1a 60%, #05060c);
+    overflow: hidden;
+    box-shadow: 0 0 60px rgba(0,0,0,0.6);
+  }
+
+  /* floating background sprites */
+  .float-sprite {
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    opacity: 0;
+    filter: drop-shadow(0 0 18px rgba(77,215,255,0.5));
+    animation: floatIn 2.4s ease forwards, drift 6s ease-in-out infinite;
+  }
+  .float-sprite.s1 { top: 10%; left: 6%;  animation-delay: 0.8s, 3.2s; }
+  .float-sprite.s2 { top: 14%; right: 8%; width: 75px; height:75px; animation-delay: 1.0s, 3.4s; }
+  .float-sprite.s3 { bottom: 22%; left: 8%; width: 80px; height:80px; animation-delay: 1.2s, 3.6s; }
+  .float-sprite.s4 { bottom: 26%; right: 6%; width: 70px; height:70px; animation-delay: 1.4s, 3.8s; }
+
+  @keyframes floatIn {
+    0%   { opacity: 0; transform: scale(0.4) rotate(-15deg); }
+    100% { opacity: 0.9; transform: scale(1) rotate(0deg); }
+  }
+  @keyframes drift {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-16px); }
+  }
+
+  .center {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 8%;
+  }
+
+  /* logo / title block */
+  .logo-wrap {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    text-align: center;
+    opacity: 0;
+    animation: logoPop 0.9s cubic-bezier(.2,1.6,.4,1) 0.3s forwards,
+               logoShrink 0.6s ease 3.2s forwards;
+  }
+  .logo-emoji {
+    font-size: 76px;
+    filter: drop-shadow(0 0 22px rgba(77,215,255,0.8));
+  }
+  .logo-title {
+    margin-top: 10px;
+    font-size: 46px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #4dd7ff, #a86bff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  @keyframes logoPop {
+    0%   { opacity: 0; transform: translate(-50%,-50%) scale(0.3) rotate(-8deg); }
+    60%  { opacity: 1; transform: translate(-50%,-50%) scale(1.08) rotate(2deg); }
+    100% { opacity: 1; transform: translate(-50%,-50%) scale(1) rotate(0deg); }
+  }
+  @keyframes logoShrink {
+    0%   { top: 50%; transform: translate(-50%,-50%) scale(1); }
+    100% { top: 11%; transform: translate(-50%,-50%) scale(0.42); }
+  }
+
+  /* text lines */
+  .line {
+    position: absolute;
+    left: 8%;
+    right: 8%;
+    top: 50%;
+    transform: translateY(-50%) scale(0.85);
+    opacity: 0;
+    font-weight: 800;
+    color: #eaf0ff;
+    line-height: 1.35;
+  }
+
+  .line .accent {
+    background: linear-gradient(90deg, #4dd7ff, #a86bff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  @keyframes lineInOut {
+    0%   { opacity: 0; transform: translateY(-50%) scale(0.8); }
+    14%  { opacity: 1; transform: translateY(-50%) scale(1.04); }
+    22%  { opacity: 1; transform: translateY(-50%) scale(1); }
+    82%  { opacity: 1; transform: translateY(-50%) scale(1); }
+    100% { opacity: 0; transform: translateY(-50%) scale(0.85); }
+  }
+
+  @keyframes lineInHold {
+    0%   { opacity: 0; transform: translateY(-50%) scale(0.8); }
+    18%  { opacity: 1; transform: translateY(-50%) scale(1.05); }
+    30%  { opacity: 1; transform: translateY(-50%) scale(1); }
+    100% { opacity: 1; transform: translateY(-50%) scale(1); }
+  }
+
+  .line1 { font-size: 40px; animation: lineInOut 2.4s ease 3.6s forwards; }
+  .line2 { font-size: 34px; animation: lineInOut 3s ease 6.2s forwards; }
+  .line3 { font-size: 34px; animation: lineInOut 2.8s ease 9.4s forwards; }
+
+  .cta {
+    position: absolute;
+    left: 8%;
+    right: 8%;
+    top: 50%;
+    transform: translateY(-50%) scale(0.7);
+    opacity: 0;
+    text-align: center;
+    animation: lineInHold 2.6s cubic-bezier(.2,1.5,.4,1) 12.2s forwards;
+  }
+  .cta-title {
+    font-size: 38px;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #06101f;
+    background: linear-gradient(90deg, #4dd7ff, #a86bff);
+    padding: 18px 24px;
+    border-radius: 20px;
+    display: inline-block;
+    box-shadow: 0 0 40px rgba(77,215,255,0.5);
+    animation: pulse 1.4s ease-in-out infinite;
+  }
+  .cta-handle {
+    margin-top: 22px;
+    font-size: 26px;
+    font-weight: 700;
+    color: #9aa4c7;
+  }
+  .cta-handle b { color: #4dd7ff; }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+  }
+
+  .footer-badge {
+    position: absolute;
+    bottom: 6%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 15px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #4dd7ff;
+    opacity: 0;
+    animation: fadeIn 1s ease 13.2s forwards;
+    border: 1px solid #4dd7ff;
+    padding: 6px 16px;
+    border-radius: 20px;
+    background: rgba(77,215,255,0.08);
+  }
+  @keyframes fadeIn { to { opacity: 1; } }
+</style>
+</head>
+<body>
+
+  <div class="stage">
+
+    <img class="float-sprite s1" src="https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Fire_Unvault_Ch7S3_ui_L.webp" alt="">
+    <img class="float-sprite s2" src="https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Water_Unvault_Ch7S3_ui_L.webp" alt="">
+    <img class="float-sprite s3" src="https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Earth_Ch7S3_UI_L.webp" alt="">
+    <img class="float-sprite s4" src="https://fortnite.gg/img/x/sprites/icons/T_Icon_BR_Air_Default_L.webp" alt="">
+
+    <div class="logo-wrap">
+      <div class="logo-emoji">🔄</div>
+      <div class="logo-title">Troca de<br>Sprites</div>
+    </div>
+
+    <div class="line line1">Quer trocar <span class="accent">sprites</span> comigo? 👀</div>
+
+    <div class="line line2">O link tá <span class="accent">📌 fixado</span><br>no comentário</div>
+
+    <div class="line line3">...ou na <span class="accent">descrição</span><br>do meu perfil 📝</div>
+
+    <div class="cta">
+      <div class="cta-title">Marca o que<br>você quer 🎮</div>
+      <div class="cta-handle">é só entrar no link · <b>@goguenblouts</b></div>
+    </div>
+
+    <div class="footer-badge">Live · TTK</div>
+
+  </div>
+
+</body>
+</html>
