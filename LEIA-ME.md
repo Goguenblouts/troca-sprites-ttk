@@ -1,6 +1,13 @@
 # Troca de Sprites - TTK
 
-Site pronto pra você divulgar no chat da live. Seus inscritos preenchem o nick e marcam os sprites que querem trocar; tudo cai numa planilha do Google que você acompanha pelo `/admin`.
+**Já está tudo no ar.** Configurei o backend e publiquei o site pra você:
+
+- Site (manda esse link no chat da live): https://goguenblouts.github.io/troca-sprites-ttk/
+- Painel admin (senha: `ttk-sprites-2026`): https://goguenblouts.github.io/troca-sprites-ttk/admin.html
+- Planilha com os pedidos: sua Google Sheet "Pedidos TTK", aba "Pedidos"
+- Repositório no GitHub: https://github.com/Goguenblouts/troca-sprites-ttk
+
+O resto deste arquivo é a documentação de como tudo funciona, caso você queira mexer em algo depois (trocar a senha, adicionar sprites, editar o backend etc).
 
 Arquivos:
 - `index.html` — página que os inscritos preenchem
