@@ -3,6 +3,17 @@
 // ============================================================
 
 let allOrders = [];
+let spriteImageMap = {};
+
+async function loadSpriteImages() {
+  try {
+    const res = await fetch("sprites.json", { cache: "no-store" });
+    const sprites = await res.json();
+    sprites.forEach(s => { spriteImageMap[s.name] = s.image; });
+  } catch (err) {
+    console.error("Não foi possível carregar sprites.json", err);
+  }
+}
 
 const loginScreen = document.getElementById("loginScreen");
 const adminScreen = document.getElementById("adminScreen");
@@ -37,6 +48,9 @@ loginBtn.addEventListener("click", () => {
 passInput.addEventListener("keydown", (e) => { if (e.key === "Enter") loginBtn.click(); });
 
 async function loadOrders() {
+  if (Object.keys(spriteImageMap).length === 0) {
+    await loadSpriteImages();
+  }
   if (!CONFIG.APPS_SCRIPT_URL || CONFIG.APPS_SCRIPT_URL.includes("COLE_AQUI")) {
     emptyState.style.display = "block";
     emptyState.textContent = "Configure a URL do Apps Script em config.js primeiro.";
@@ -95,7 +109,12 @@ function render() {
       <td>${formatDate(o.Data)}</td>
       <td><b>${o.Nick || ""}</b></td>
       <td>${o.EpicID || "-"}</td>
-      <td>${sprites.map(s => `<span class="chip">${s}</span>`).join("")}</td>
+      <td>${sprites.map(s => {
+        const img = spriteImageMap[s];
+        return img
+          ? `<span class="chip chip-thumb" title="${s}"><img src="${img}" alt="${s}" loading="lazy"></span>`
+          : `<span class="chip">${s}</span>`;
+      }).join("")}</td>
       <td><span class="status-pill ${statusClass}">${status}</span></td>
       <td class="row-actions">
         <button data-action="toggle" data-id="${o.ID}" data-status="${status}">
